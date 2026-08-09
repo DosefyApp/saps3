@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://www.dosefy.com.br/app/calculadoras/saps3",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "destination": "https://www.dosefy.com.br/app/calculadoras/saps3",
       "permanent": true
